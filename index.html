@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Masterclass</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <h1>HTML Beginner Masterclass</h1>
+  <p>Learn, Practice & Take Quiz</p>
+  <p>⏳ Time Left: <span id="timer">02:00</span></p>
+</header>
+
+<!-- INTRO -->
+<section>
+<h2>What is HTML?</h2>
+<p>HTML stands for <strong>HyperText Markup Language</strong>.</p>
+<p>It is the standard language used to create webpages. HTML describes the structure of a webpage using elements called <strong>tags</strong>.</p>
+</section>
+
+<!-- STRUCTURE -->
+<section>
+<h2>Basic HTML Document Structure</h2>
+
+<p>Every HTML document must start with this structure:</p>
+
+<code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;My First Heading&lt;/h1&gt;
+    &lt;p&gt;My first paragraph.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code>
+
+<h3>Explanation of Each Tag:</h3>
+
+<ul>
+<li><strong>&lt;!DOCTYPE html&gt;</strong> → Declares HTML5 document.</li>
+<li><strong>&lt;html&gt;</strong> → Root element of the page.</li>
+<li><strong>&lt;head&gt;</strong> → Contains metadata (not visible).</li>
+<li><strong>&lt;title&gt;</strong> → Sets browser tab title.</li>
+<li><strong>&lt;body&gt;</strong> → Contains visible webpage content.</li>
+</ul>
+</section>
+
+<!-- BASIC TAGS -->
+<section>
+<h2>Important Basic Tags</h2>
+
+<ul>
+<li><strong>&lt;h1&gt; to &lt;h6&gt;</strong> → Headings</li>
+<li><strong>&lt;p&gt;</strong> → Paragraph</li>
+<li><strong>&lt;a&gt;</strong> → Link</li>
+<li><strong>&lt;img&gt;</strong> → Image</li>
+<li><strong>&lt;div&gt;</strong> → Container</li>
+<li><strong>&lt;br&gt;</strong> → Line break</li>
+<li><strong>&lt;hr&gt;</strong> → Horizontal line</li>
+</ul>
+</section>
+
+<!-- CODE PLAYGROUND -->
+<section>
+<h2>💻 Try It Yourself</h2>
+<p>Edit the code below and click Run:</p>
+
+<textarea id="codeArea">
+<!DOCTYPE html>
+<html>
+<head>
+<title>Practice</title>
+</head>
+<body>
+<h1>Hello Students 👋</h1>
+<p>This is my HTML practice.</p>
+</body>
+</html>
+</textarea>
+
+<button onclick="runCode()">Run Code</button>
+
+<iframe id="output"></iframe>
+</section>
+
+<!-- QUIZ -->
+<section>
+<h2>📝 Quiz</h2>
+
+<label>Enter Your Name:</label>
+<input type="text" id="studentName" placeholder="Your name here">
+
+<div>
+<p>1. What does HTML stand for?</p>
+<input type="radio" name="q1" value="A"> HyperText Markup Language<br>
+<input type="radio" name="q1" value="B"> HighText Machine Language<br>
+<input type="radio" name="q1" value="C"> HyperTool Multi Language<br>
+<p id="result1"></p>
+</div>
+
+<div>
+<p>2. Which tag contains visible content?</p>
+<input type="radio" name="q2" value="A"> &lt;head&gt;<br>
+<input type="radio" name="q2" value="B"> &lt;body&gt;<br>
+<input type="radio" name="q2" value="C"> &lt;title&gt;<br>
+<p id="result2"></p>
+</div>
+
+<div>
+<p>3. Which tag creates a link?</p>
+<input type="radio" name="q3" value="A"> &lt;img&gt;<br>
+<input type="radio" name="q3" value="B"> &lt;a&gt;<br>
+<input type="radio" name="q3" value="C"> &lt;link&gt;<br>
+<p id="result3"></p>
+</div>
+
+<p id="finalScore"></p>
+
+<button id="submitBtn" onclick="sendToWhatsApp()">Submit Assignment</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
